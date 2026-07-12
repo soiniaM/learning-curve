@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: learningCurve
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/learning_curve
+    username: postgres
+    password: postgres
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
